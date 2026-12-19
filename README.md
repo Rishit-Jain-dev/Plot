@@ -4,7 +4,8 @@
 
 <b><i>A custom CoreXY pen plotter, made for Crossroads, Hack Club.</i></b>
 
-<br><br>
+<br>https://cad.onshape.com/documents/747745b3f7720814cdee835a/w/e4cb7df7e29042aea8e7c020/e/1edef3b707785d80e26a7462?renderMode=0&uiState=6b26ed2ac1e0138f70102c4c
+<br>
 
 <img width="993" height="833" alt="image" src="https://github.com/user-attachments/assets/f129eec1-59ef-4125-80b9-545661669c26" />
 
