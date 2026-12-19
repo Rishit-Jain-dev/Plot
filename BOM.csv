@@ -1,39 +1,38 @@
-Section,Part,Qty,Price (GBP),Link,Notes
-Motion - XY,GT2 6mm Timing Belt,5m,,,2 belt loops (~2m each) + spare
-Motion - XY,GT2 20T Timing Pulley (5mm bore),2,,,Driven pulleys on the A/B motor shafts
-Motion - XY,GT2 20T Toothed Idler (5mm bore),4,,,"Belt corners, toothed side"
-Motion - XY,GT2 Smooth Idler (5mm bore),4,,,"Belt corners, smooth back side"
-Motion - XY,8mm Linear Rod,4,,,"2 for Y axis, 2 for X gantry (cut to frame size)"
-Motion - XY,SK8 Rod Support / Clamp,4,,,Holds the Y rods to the frame
-Motion - XY,LM8UU Linear Bearing,8,,,2 per rod
-Motion - XY,SG90 Micro Servo,1,,,Pen lift (Octopus servo header)
-Motion - XY,Endstop Microswitch,2,,,X and Y homing
-Motion - Z,"T8 Lead Screw (8mm, 2mm pitch)",4,,,One per bed corner (cut to frame height)
-Motion - Z,T8 Brass Lead Screw Nut,4,,,Mounts to the bed carrier
-Motion - Z,5mm-8mm Flexible Shaft Coupler,4,,,Z motor shaft to lead screw
-Motion - Z,KFL08 Pillow Block Bearing,4,,,Supports the top of each lead screw
-Motion - Z,Endstop Microswitch,1,,,Z homing
-Stepper Motors,"NEMA 17 Stepper Motor (5-pack, 17HS19-2004S1)",1 pack (5),33.10,https://www.stepperonline.co.uk/5pcs-nema-17-bipolar-59ncm-83-55oz-in-2a-42x42x48mm-4-wires-w-1m-cable-connector-5-17hs19-2004s1.html,"4x Z, 1x CoreXY A"
-Stepper Motors,"NEMA 17 Stepper Motor (single, 17HS19-2004S1)",1,7.60,https://www.stepperonline.co.uk/nema-17-bipolar-59ncm-83-55oz-in-2a-42x42x48mm-4-wires-w-1m-cable-connector-17hs19-2004s1.html,CoreXY B
-Frame,2020 Aluminium Extrusion,12,,,4 vertical + 8 horizontal (cut to frame size)
-Frame,2020 Corner Bracket,24,,,3 per corner x 8 corners
-Frame,M5 Drop-in T-Nut (2020),100,,,"Brackets, motor mounts, rod clamps"
-Frame,Bed Support Plate (aluminium / plywood),1,,,Carrier plate the lead screw nuts bolt to
-Frame,Drawing Surface (acrylic / aluminium),1,,,Top bed plate
-Frame,Removable Drawing Sheet (PEI / thin board),1,,,"White top surface, holds the paper"
-Frame,Paper Clips / Bulldog Clips,4,,,Hold the paper down
-Frame,Plywood Base,1,4.99,https://www.amazon.co.uk/dp/B0F882332F,Base the frame sits on
-Electronics,BIGTREETECH Octopus V1.1,1,89.99,https://www.amazon.co.uk/dp/B0991B8ZRL,Control board (8 driver slots)
-Electronics,TMC2209 Stepper Driver,6,,,2x CoreXY + 4x Z
-Electronics,BIGTREETECH TFT35 V3.0 Touchscreen,1,,,Front-mounted screen
-Electronics,24V 6A 144W Power Supply Adapter,1,14.99,https://www.amazon.co.uk/dp/B0CMZP43M5,Power supply
-Electronics,DC Jack to Screw Terminal Adapter,1,,,PSU barrel plug to board
-Electronics,Stepper Motor Extension Cable (1m),2,,,Reach from the top A/B motors to the board
-Electronics,Electronics Enclosure,1,,,"Box in the base for the board + PSU, with vent holes"
-Hardware,M3 Socket Head Screw Assortment (M3x6 to M3x30),1 kit,,,"Motors, endstops, carriage, screen, couplers"
-Hardware,M3 Hex Nuts,1 pack,,,Pairs with the M3 screws
-Hardware,M3 Heat-set Inserts,1 pack,,,"Carriage, pen holder, bed carrier"
-Hardware,M5 Screws,1,4.29,https://www.amazon.co.uk/dp/B0FWCLW6V2,Idler axles + frame
-Hardware,M5 Heat-set Inserts,1,5.89,https://www.amazon.co.uk/dp/B0FJ1WSND8,Idler mounts
-Hardware,Filament,1,19.99,https://uk.store.sunlu.com/collections/abs-filament/products/over-3kg-bundle-sale-abs-filament-1kg-roll,"Motor mounts, carriage, pen holder, screen bezel, bed brackets"
-Total,Sourced items only,,180.84,,
+Section,Part,Qty,Price (GBP),Status,Link,Notes
+Motion - XY,GT2 6mm Timing Belt (5m reel),1,3.50,Checked,https://thepihut.com/products/gt2-6mm-timing-belt-5m-reel,2 belt loops (~2m each) + spare
+Motion - XY,GT2 20T Timing Pulley 5mm bore (5-pack),1,12.08,Checked,https://www.amazon.co.uk/dp/B08JJQ1CDR,Driven pulleys on the A/B motors (3 spare)
+Motion - XY,GT2 20T Toothed Idler 5mm bore (4-pack),1,8.00,Estimate,,"Belt corners, toothed side"
+Motion - XY,GT2 Smooth Idler 5mm bore (4-pack),1,7.00,Estimate,,"Belt corners, smooth back side"
+Motion - XY,8mm Linear Rod (400mm),4,15.00,Estimate,,"2 for Y axis, 2 for X gantry"
+Motion - XY,SK8 Rod Support (4-pack),1,7.00,Estimate,,Holds the Y rods to the frame
+Motion - XY,LM8UU Linear Bearing (10-pack),1,9.87,Checked,https://www.amazon.co.uk/lm8uu-linear-bearings/s?k=lm8uu+linear+bearings,2 per rod (2 spare)
+Motion - XY,SG90 Micro Servo,1,4.00,Estimate,,Pen lift (Octopus servo header)
+Motion - XY,Mechanical Endstop with Cable (6-pack),1,6.99,Checked,https://www.amazon.co.uk/3d-printer-limit-switch/s?k=3d+printer+limit+switch,"X, Y and Z homing (3 spare)"
+Motion - Z,"T8 Lead Screw 400mm with Brass Nut (4-pack)",1,30.00,Estimate,,One per bed corner
+Motion - Z,5mm-8mm Flexible Shaft Coupler (4-pack),1,18.29,Checked,https://www.amazon.co.uk/dp/B0DC2X9FF9,Z motor shaft to lead screw
+Motion - Z,KFL08 Pillow Block Bearing (4-pack),1,24.95,Checked,https://www.fruugo.co.uk/4pcs-kfl08-8mm-zinc-alloy-bearing-pillow-block-flange-bearing-alignment/p-225001059-480323445,Supports the top of each lead screw
+Stepper Motors,"NEMA 17 Stepper Motor (5-pack, 17HS19-2004S1)",1,33.10,Checked,https://www.stepperonline.co.uk/5pcs-nema-17-bipolar-59ncm-83-55oz-in-2a-42x42x48mm-4-wires-w-1m-cable-connector-5-17hs19-2004s1.html,"4x Z, 1x CoreXY A"
+Stepper Motors,"NEMA 17 Stepper Motor (single, 17HS19-2004S1)",1,7.60,Checked,https://www.stepperonline.co.uk/nema-17-bipolar-59ncm-83-55oz-in-2a-42x42x48mm-4-wires-w-1m-cable-connector-17hs19-2004s1.html,CoreXY B
+Frame,2020 Aluminium Extrusion (400mm),12,40.00,Estimate,,4 vertical + 8 horizontal
+Frame,"2020 Corner Bracket Set (24 brackets + 48 M5 bolts + T-nuts)",1,14.99,Checked,https://www.amazon.co.uk/dp/B0GH893DP8,3 per corner x 8 corners
+Frame,M5 Drop-in T-Nut 2020 (100-pack),1,9.00,Estimate,,"Motor mounts, rod clamps, extras"
+Frame,Aluminium Sheet 300x300x3mm,1,8.04,Checked,https://www.aluminium-online.co.uk/product/aluminium-sheet-3mm-length-300mm-width-300mm-2/,Bed support plate (lead screw nuts bolt to it)
+Frame,3mm Acrylic Sheet A3 (420x297mm),1,6.49,Checked,https://www.retailacrylics.co.uk/3mm-clear-acrylic-sheet-a3-size--420-x-297mm-585-p.asp,Drawing surface (fits A4 paper)
+Frame,Removable Drawing Sheet (PEI / thin board),1,15.00,Estimate,,White top surface
+Frame,Bulldog Clips (pack),1,3.00,Estimate,,Hold the paper down
+Frame,Plywood Base,1,4.99,Checked,https://www.amazon.co.uk/dp/B0F882332F,Base the frame sits on
+Electronics,BIGTREETECH Octopus V1.1,1,89.99,Checked,https://www.amazon.co.uk/dp/B0991B8ZRL,Control board (8 driver slots)
+Electronics,TMC2209 Stepper Driver,6,40.00,Estimate,,2x CoreXY + 4x Z (usually sold in 4-packs)
+Electronics,BIGTREETECH TFT35 V3.0 Touchscreen,1,40.00,Estimate,,Front-mounted screen
+Electronics,24V 6A 144W Power Supply Adapter,1,14.99,Checked,https://www.amazon.co.uk/dp/B0CMZP43M5,Power supply
+Electronics,DC Jack to Screw Terminal Adapter,1,4.00,Estimate,,PSU barrel plug to board
+Electronics,Stepper Motor Extension Cable 1m,2,6.00,Estimate,,Reach from the top A/B motors to the board
+Electronics,Electronics Enclosure,1,0.00,3D printed,,"Printed box in the base, with vent holes"
+Hardware,M3 Socket Head Screw + Nut Assortment Kit,1,12.00,Estimate,,"Motors, endstops, carriage, screen, couplers"
+Hardware,M3 Heat-set Inserts (pack),1,7.00,Estimate,,"Carriage, pen holder, bed carrier"
+Hardware,M5 Screws,1,4.29,Checked,https://www.amazon.co.uk/dp/B0FWCLW6V2,Idler axles + frame
+Hardware,M5 Heat-set Inserts,1,5.89,Checked,https://www.amazon.co.uk/dp/B0FJ1WSND8,Idler mounts
+Hardware,Filament,1,19.99,Checked,https://uk.store.sunlu.com/collections/abs-filament/products/over-3kg-bundle-sale-abs-filament-1kg-roll,"Motor mounts, carriage, pen holder, screen bezel"
+Total,Checked prices,,286.04,,,
+Total,Estimated prices,,247.00,,,
+Total,Grand total (approx),,533.04,,,
